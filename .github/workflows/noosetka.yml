@@ -1,6 +1,13 @@
 name: noosetka
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "noosetka.py"
+      - "layout.json"
+      - "noo/**"
+      - ".github/workflows/noosetka.yml"
   schedule:
     - cron: "23 */6 * * *"
   workflow_dispatch:
