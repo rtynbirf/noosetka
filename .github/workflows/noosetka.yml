@@ -20,7 +20,10 @@ jobs:
   measure:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # был v4 — канон М-28
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned checkout action
+        with:
+          fetch-depth: 0
+          persist-credentials: true
 
       - name: Промер миров и рендер пульта
         run: |
@@ -30,34 +33,35 @@ jobs:
 
       - name: Бот-коммит снимка (пересборка на свежем main, retry без force)
         run: |
+          set -euo pipefail
           git config user.name "noosetka[bot]"
           git config user.email "noosetka[bot]@users.noreply.github.com"
+
           for attempt in 1 2 3 4 5; do
-            git fetch origin main
+            git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main
             git reset --hard origin/main
+
+            # Generated artefacts must always be rebuilt from the exact main
+            # revision we are about to publish; never rebase stale generated blobs.
             python3 noosetka.py all
             python3 noosetka.py verify
             python3 -m unittest test_noosetka -v
-            git add noosetka.svg index.html noo/snapshot.json
+
+            git add -- noosetka.svg index.html noo/snapshot.json
             if git diff --cached --quiet; then
               echo "Снимок уже актуален относительно origin/main"
               exit 0
             fi
+
             git commit -m "НОО: промер пульта — авт · $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-            if git push origin HEAD:main; then
+            if git push origin HEAD:refs/heads/main; then
+              echo "Снимок опубликован"
               exit 0
             fi
-            echo "Main изменился во время публикации; пересобираем на свежем main ($attempt/5)"
+
+            echo "Публикация отклонена (вероятно, main изменился); полный повтор промера ($attempt/5)"
             sleep $((attempt * 2))
           done
+
           echo "::error::Не удалось опубликовать актуальный снимок после 5 безопасных попыток"
-          exit 1
-            fi
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            echo "Push отклонён из-за параллельного коммита; повтор $attempt/5"
-            sleep $((attempt * 2))
-          done
-          echo "::error::Не удалось опубликовать снимок после 5 безопасных попыток"
           exit 1
