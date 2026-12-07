@@ -28,18 +28,30 @@ jobs:
           python3 noosetka.py verify
           python3 -m unittest test_noosetka -v
 
-      - name: Бот-коммит снимка (append-only, retry без force)
+      - name: Бот-коммит снимка (пересборка на свежем main, retry без force)
         run: |
           git config user.name "noosetka[bot]"
           git config user.email "noosetka[bot]@users.noreply.github.com"
-          git add noosetka.svg index.html noo/snapshot.json
-          git diff --cached --quiet || git commit -m "НОО: промер пульта — авт · $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            if ! git rebase origin/main; then
-              git rebase --abort || true
-              echo "::error::Не удалось безопасно перебазировать снимок на свежий main"
-              exit 1
+            git reset --hard origin/main
+            python3 noosetka.py all
+            python3 noosetka.py verify
+            python3 -m unittest test_noosetka -v
+            git add noosetka.svg index.html noo/snapshot.json
+            if git diff --cached --quiet; then
+              echo "Снимок уже актуален относительно origin/main"
+              exit 0
+            fi
+            git commit -m "НОО: промер пульта — авт · $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Main изменился во время публикации; пересобираем на свежем main ($attempt/5)"
+            sleep $((attempt * 2))
+          done
+          echo "::error::Не удалось опубликовать актуальный снимок после 5 безопасных попыток"
+          exit 1
             fi
             if git push origin HEAD:main; then
               exit 0
