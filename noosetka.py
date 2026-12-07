@@ -122,6 +122,16 @@ def load_registry(path=None):
             "order": int(it.get("порядок", 0) or 0),
         })
     worlds.sort(key=lambda w: (w["order"], w["repo"].lower()))
+    seen = set()
+    duplicates = set()
+    for world in worlds:
+        key = world["repo"].casefold()
+        if key in seen:
+            duplicates.add(world["repo"])
+        seen.add(key)
+    if duplicates:
+        names = ", ".join(sorted(duplicates, key=str.casefold))
+        raise ValueError("реестр содержит повторяющиеся репозитории: %s" % names)
     return worlds
 
 
