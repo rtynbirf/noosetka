@@ -1,316 +1,316 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="359" viewBox="0 0 900 359" role="img" aria-label="НООСЕТКА · ПУЛЬТ МИРОВ">
-<rect width="900" height="359" rx="16" fill="#0b0f14"/>
-<rect x="0.5" y="0.5" width="899" height="358" rx="16" fill="none" stroke="#1e293b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-label="НООСЕТКА · ПУЛЬТ МИРОВ">
+<rect width="900" height="390" rx="16" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="899" height="389" rx="16" fill="none" stroke="#1e293b"/>
 <text x="28" y="44" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="21" font-weight="bold" fill="#e5e7eb">НООСЕТКА · ПУЛЬТ МИРОВ</text>
 <text x="872" y="44" text-anchor="end" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#64748b">вымеряется, не декларируется · GHOST → WIRE → LIVE → READY · REVE: layout → render</text>
-<circle cx="30.3" cy="78.3" r="2.3" fill="#38bdf8"/><circle cx="30.3" cy="84.7" r="2.3" fill="#38bdf8"/><circle cx="30.3" cy="91.1" r="2.3" fill="#38bdf8"/><circle cx="36.7" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="36.7" cy="84.7" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="36.7" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/>
-<circle cx="44.8" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="44.8" cy="84.7" r="2.3" fill="#38bdf8"/><circle cx="44.8" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="51.2" cy="78.3" r="2.3" fill="#38bdf8"/><circle cx="51.2" cy="84.7" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="51.2" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/>
-<circle cx="59.3" cy="78.3" r="2.3" fill="#38bdf8"/><circle cx="59.3" cy="84.7" r="2.3" fill="#38bdf8"/><circle cx="59.3" cy="91.1" r="2.3" fill="#38bdf8"/><circle cx="65.7" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="65.7" cy="84.7" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="65.7" cy="91.1" r="2.3" fill="#38bdf8"/>
-<circle cx="73.8" cy="78.3" r="2.3" fill="#38bdf8"/><circle cx="73.8" cy="84.7" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="73.8" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="80.2" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="80.2" cy="84.7" r="2.3" fill="#38bdf8"/><circle cx="80.2" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/>
-<text x="96" y="92" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="18" font-weight="bold" fill="#38bdf8">LIVE</text>
-<text x="872" y="92" text-anchor="end" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" fill="#94a3b8">READY 1 · LIVE 79 · SEALED 1</text>
-<g><title>.github — LIVE · LIVE · ядро в репо · 219ms</title>
+<circle cx="30.3" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="30.3" cy="84.7" r="2.3" fill="#f59e0b"/><circle cx="30.3" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="36.7" cy="78.3" r="2.3" fill="#f59e0b"/><circle cx="36.7" cy="84.7" r="2.3" fill="#f59e0b"/><circle cx="36.7" cy="91.1" r="2.3" fill="#f59e0b"/>
+<circle cx="44.8" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="44.8" cy="84.7" r="2.3" fill="#f59e0b"/><circle cx="44.8" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="51.2" cy="78.3" r="2.3" fill="#f59e0b"/><circle cx="51.2" cy="84.7" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="51.2" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/>
+<circle cx="59.3" cy="78.3" r="2.3" fill="#f59e0b"/><circle cx="59.3" cy="84.7" r="2.3" fill="#f59e0b"/><circle cx="59.3" cy="91.1" r="2.3" fill="#f59e0b"/><circle cx="65.7" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="65.7" cy="84.7" r="2.3" fill="#f59e0b"/><circle cx="65.7" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/>
+<circle cx="73.8" cy="78.3" r="2.3" fill="#f59e0b"/><circle cx="73.8" cy="84.7" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="73.8" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="80.2" cy="78.3" r="1.26" fill="#1e293b" fill-opacity="0.18"/><circle cx="80.2" cy="84.7" r="2.3" fill="#f59e0b"/><circle cx="80.2" cy="91.1" r="1.26" fill="#1e293b" fill-opacity="0.18"/>
+<text x="96" y="92" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="18" font-weight="bold" fill="#f59e0b">WIRE</text>
+<text x="872" y="92" text-anchor="end" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" fill="#94a3b8">READY 1 · LIVE 79 · WIRE 7 · SEALED 1</text>
+<g><title>.github — LIVE · LIVE · ядро в репо · 306ms</title>
 <rect x="28" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="37.7" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="37.7" cy="136" r="1.7" fill="#38bdf8"/><circle cx="37.7" cy="140.6" r="1.7" fill="#38bdf8"/><circle cx="42.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="136" r="1.7" fill="#38bdf8"/><circle cx="42.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>agryp — LIVE · LIVE · ядро в репо · 139ms</title>
+<g><title>agryp — LIVE · LIVE · ядро в репо · 106ms</title>
 <rect x="59" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="68.7" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="68.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="136" r="1.7" fill="#38bdf8"/><circle cx="73.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>assembly-protocol — LIVE · LIVE · ядро в репо · 149ms</title>
+<g><title>assembly-protocol — LIVE · LIVE · ядро в репо · 104ms</title>
 <rect x="90" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="99.7" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="99.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>cell-rs — LIVE · LIVE · ядро в репо · 215ms</title>
+<g><title>cell-rs — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="121" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="130.7" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="130.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="135.3" cy="136" r="1.7" fill="#38bdf8"/><circle cx="135.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>cell-swarm — LIVE · LIVE · ядро в репо · 140ms</title>
+<g><title>cell-swarm — LIVE · LIVE · ядро в репо · 99ms</title>
 <rect x="152" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="161.7" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="161.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="140.6" r="1.7" fill="#38bdf8"/><circle cx="166.3" cy="131.4" r="1.7" fill="#38bdf8"/><circle cx="166.3" cy="136" r="1.7" fill="#38bdf8"/><circle cx="166.3" cy="140.6" r="1.7" fill="#38bdf8"/>
 </g>
-<g><title>cell65-host — LIVE · LIVE · ядро в репо · 172ms</title>
+<g><title>cell65-host — LIVE · LIVE · ядро в репо · 99ms</title>
 <rect x="183" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="192.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>code — LIVE · LIVE · ядро в репо · 173ms</title>
+<g><title>code — LIVE · LIVE · ядро в репо · 95ms</title>
 <rect x="214" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="223.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>combain-v2 — LIVE · LIVE · ядро в репо · 170ms</title>
+<g><title>combain-v2 — LIVE · LIVE · ядро в репо · 112ms</title>
 <rect x="245" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="254.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>commons — LIVE · LIVE · ядро в репо · 176ms</title>
+<g><title>commons — LIVE · LIVE · ядро в репо · 103ms</title>
 <rect x="276" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="285.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>dogovor — LIVE · LIVE · ядро в репо · 183ms</title>
+<g><title>dogovor — LIVE · LIVE · ядро в репо · 121ms</title>
 <rect x="307" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="316.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>domovenok — LIVE · LIVE · ядро в репо · 226ms</title>
+<g><title>domovenok — LIVE · LIVE · ядро в репо · 104ms</title>
 <rect x="338" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="347.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>domovoy — LIVE · LIVE · ядро в репо · 165ms</title>
+<g><title>domovoy — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="369" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="378.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>domovoy-ritual — LIVE · LIVE · ядро в репо · 178ms</title>
+<g><title>domovoy-ritual — LIVE · LIVE · ядро в репо · 106ms</title>
 <rect x="400" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="409.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>domovoy-tweaker — LIVE · LIVE · ядро в репо · 151ms</title>
+<g><title>domovoy-tweaker — LIVE · LIVE · ядро в репо · 111ms</title>
 <rect x="431" y="124" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="440.7" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="131.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="136" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="140.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>door-zero — LIVE · LIVE · ядро в репо · 174ms</title>
+<g><title>door-zero — LIVE · LIVE · ядро в репо · 132ms</title>
 <rect x="28" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="37.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>edinyy-svod — LIVE · LIVE · ядро в репо · 155ms</title>
+<g><title>edinyy-svod — LIVE · LIVE · ядро в репо · 107ms</title>
 <rect x="59" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="68.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>ekonomika — LIVE · LIVE · ядро в репо · 157ms</title>
+<g><title>ekonomika — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="90" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="99.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>ekspozicii — LIVE · LIVE · ядро в репо · 195ms</title>
+<g><title>ekspozicii — LIVE · LIVE · ядро в репо · 102ms</title>
 <rect x="121" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="130.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>fond-host — LIVE · LIVE · ядро в репо · 267ms</title>
+<g><title>fond-host — LIVE · LIVE · ядро в репо · 123ms</title>
 <rect x="152" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="161.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>free-man — LIVE · LIVE · ядро в репо · 181ms</title>
+<g><title>free-man — LIVE · LIVE · ядро в репо · 93ms</title>
 <rect x="183" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="192.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>github-doctrine — LIVE · LIVE · ядро в репо · 132ms</title>
+<g><title>github-doctrine — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="214" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="223.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>github-runbook — LIVE · LIVE · ядро в репо · 151ms</title>
+<g><title>github-runbook — LIVE · LIVE · ядро в репо · 107ms</title>
 <rect x="245" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="254.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>global-practice-atlas — LIVE · LIVE · ядро в репо · 191ms</title>
+<g><title>global-practice-atlas — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="276" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="285.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>global-video-platforms-registry — LIVE · LIVE · ядро в репо · 144ms</title>
+<g><title>global-video-platforms-registry — LIVE · LIVE · ядро в репо · 100ms</title>
 <rect x="307" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="316.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>H-PE11-PHOENIX — LIVE · LIVE · ядро в репо · 178ms</title>
+<g><title>H-PE11-PHOENIX — LIVE · LIVE · ядро в репо · 100ms</title>
 <rect x="338" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="347.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>hologram — LIVE · LIVE · ядро в репо · 173ms</title>
+<g><title>hologram — LIVE · LIVE · ядро в репо · 99ms</title>
 <rect x="369" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="378.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>index — LIVE · LIVE · ядро в репо · 154ms</title>
+<g><title>index — LIVE · LIVE · ядро в репо · 165ms</title>
 <rect x="400" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="409.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>inv-automat — LIVE · LIVE · ядро в репо · 224ms</title>
+<g><title>inv-automat — LIVE · LIVE · ядро в репо · 102ms</title>
 <rect x="431" y="155" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="440.7" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="162.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="167" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="171.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>invariant-manifest — LIVE · LIVE · ядро в репо · 191ms</title>
+<g><title>invariant-manifest — LIVE · LIVE · ядро в репо · 101ms</title>
 <rect x="28" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="37.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>karaoke-dream — LIVE · LIVE · ядро в репо · 182ms</title>
+<g><title>karaoke-dream — LIVE · LIVE · ядро в репо · 105ms</title>
 <rect x="59" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="68.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>karta — LIVE · LIVE · ядро в репо · 457ms</title>
+<g><title>karta — LIVE · LIVE · ядро в репо · 105ms</title>
 <rect x="90" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="99.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>kb — LIVE · LIVE · ядро в репо · 178ms</title>
+<g><title>kb — LIVE · LIVE · ядро в репо · 111ms</title>
 <rect x="121" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="130.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>khozyain — LIVE · LIVE · ядро в репо · 190ms</title>
+<g><title>khozyain — LIVE · LIVE · ядро в репо · 95ms</title>
 <rect x="152" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="161.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>language-through-the-ages — LIVE · LIVE · ядро в репо · 212ms</title>
+<g><title>language-through-the-ages — LIVE · LIVE · ядро в репо · 109ms</title>
 <rect x="183" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="192.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>lean-canon — LIVE · LIVE · ядро в репо · 173ms</title>
+<g><title>lean-canon — LIVE · LIVE · ядро в репо · 93ms</title>
 <rect x="214" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="223.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>lex-naturae — LIVE · LIVE · ядро в репо · 163ms</title>
+<g><title>lex-naturae — LIVE · LIVE · ядро в репо · 99ms</title>
 <rect x="245" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="254.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>lfs-core — LIVE · LIVE · ядро в репо · 176ms</title>
+<g><title>lfs-core — LIVE · LIVE · ядро в репо · 103ms</title>
 <rect x="276" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="285.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>linguistic-code — LIVE · LIVE · ядро в репо · 197ms</title>
+<g><title>linguistic-code — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="307" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="316.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>markitdown — LIVE · LIVE · ядро в репо · 155ms</title>
+<g><title>markitdown — LIVE · LIVE · ядро в репо · 99ms</title>
 <rect x="338" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="347.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>meta-layer-kit — LIVE · LIVE · ядро в репо · 193ms</title>
+<g><title>meta-layer-kit — LIVE · LIVE · ядро в репо · 108ms</title>
 <rect x="369" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="378.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>neutral-browser — LIVE · LIVE · ядро в репо · 163ms</title>
+<g><title>neutral-browser — LIVE · LIVE · ядро в репо · 104ms</title>
 <rect x="400" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="409.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>nous — LIVE · LIVE · ядро в репо · 168ms</title>
+<g><title>nous — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="431" y="186" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="440.7" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="193.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="198" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="202.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>os-forge — LIVE · LIVE · ядро в репо · 189ms</title>
+<g><title>os-forge — LIVE · LIVE · ядро в репо · 104ms</title>
 <rect x="28" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="37.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polimat-hub — LIVE · LIVE · ядро в репо · 179ms</title>
+<g><title>polimat-hub — LIVE · LIVE · ядро в репо · 97ms</title>
 <rect x="59" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="68.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polimat-task174 — LIVE · LIVE · ядро в репо · 214ms</title>
+<g><title>polimat-task174 — LIVE · LIVE · ядро в репо · 100ms</title>
 <rect x="90" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="99.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymat-hive — LIVE · LIVE · ядро в репо · 189ms</title>
+<g><title>polymat-hive — LIVE · LIVE · ядро в репо · 103ms</title>
 <rect x="121" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="130.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-atlas — LIVE · LIVE · ядро в репо · 275ms</title>
+<g><title>polymath-atlas — LIVE · LIVE · ядро в репо · 105ms</title>
 <rect x="152" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="161.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>POLYMATH-ATLAS-GESTALT-CANON — LIVE · LIVE · ядро в репо · 195ms</title>
+<g><title>POLYMATH-ATLAS-GESTALT-CANON — LIVE · LIVE · ядро в репо · 121ms</title>
 <rect x="183" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="192.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-atlas-v107 — LIVE · LIVE · ядро в репо · 431ms</title>
+<g><title>polymath-atlas-v107 — LIVE · LIVE · ядро в репо · 113ms</title>
 <rect x="214" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="223.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-core — LIVE · LIVE · ядро в репо · 175ms</title>
+<g><title>polymath-core — LIVE · LIVE · ядро в репо · 94ms</title>
 <rect x="245" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="254.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-gen — LIVE · LIVE · ядро в репо · 187ms</title>
+<g><title>polymath-gen — LIVE · LIVE · ядро в репо · 104ms</title>
 <rect x="276" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="285.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-multiagent — LIVE · LIVE · ядро в репо · 145ms</title>
+<g><title>polymath-multiagent — LIVE · LIVE · ядро в репо · 124ms</title>
 <rect x="307" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="316.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-os — LIVE · LIVE · ядро в репо · 136ms</title>
+<g><title>polymath-os — LIVE · LIVE · ядро в репо · 123ms</title>
 <rect x="338" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="347.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-stckg-core — LIVE · LIVE · ядро в репо · 185ms</title>
+<g><title>polymath-stckg-core — LIVE · LIVE · ядро в репо · 113ms</title>
 <rect x="369" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="378.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>polymath-tools-atlas — LIVE · LIVE · ядро в репо · 158ms</title>
+<g><title>polymath-tools-atlas — LIVE · LIVE · ядро в репо · 105ms</title>
 <rect x="400" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="409.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>red-thread-debt-audit — LIVE · LIVE · ядро в репо · 148ms</title>
+<g><title>red-thread-debt-audit — LIVE · LIVE · ядро в репо · 118ms</title>
 <rect x="431" y="217" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="440.7" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="440.7" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="224.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="229" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="445.3" cy="233.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>release-vault — LIVE · LIVE · ядро в репо · 173ms</title>
+<g><title>release-vault — LIVE · LIVE · ядро в репо · 118ms</title>
 <rect x="28" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="37.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>relomat — LIVE · LIVE · ядро в репо · 203ms</title>
+<g><title>relomat — LIVE · LIVE · ядро в репо · 97ms</title>
 <rect x="59" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="68.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>rent-mechanism-q43 — LIVE · LIVE · ядро в репо · 193ms</title>
+<g><title>rent-mechanism-q43 — LIVE · LIVE · ядро в репо · 106ms</title>
 <rect x="90" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="99.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>repo-doctrine — LIVE · LIVE · ядро в репо · 163ms</title>
+<g><title>repo-doctrine — LIVE · LIVE · ядро в репо · 97ms</title>
 <rect x="121" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="130.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>repo-seed — LIVE · LIVE · ядро в репо · 237ms</title>
+<g><title>repo-seed — LIVE · LIVE · ядро в репо · 97ms</title>
 <rect x="152" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="161.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>revo — LIVE · LIVE · ядро в репо · 192ms</title>
+<g><title>revo — LIVE · LIVE · ядро в репо · 112ms</title>
 <rect x="183" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="192.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>rtynbirf — LIVE · LIVE · ядро в репо · 135ms</title>
+<g><title>rtynbirf — LIVE · LIVE · ядро в репо · 105ms</title>
 <rect x="214" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="223.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="223.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="228.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>rtynbirf.github.io — LIVE · LIVE · ядро в репо · 180ms</title>
+<g><title>rtynbirf.github.io — LIVE · LIVE · ядро в репо · 101ms</title>
 <rect x="245" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="254.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>rumu — LIVE · LIVE · ядро в репо · 138ms</title>
+<g><title>rumu — LIVE · LIVE · ядро в репо · 122ms</title>
 <rect x="276" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="285.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>runtime-protocol — LIVE · LIVE · ядро в репо · 209ms</title>
+<g><title>runtime-protocol — LIVE · LIVE · ядро в репо · 113ms</title>
 <rect x="307" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="316.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>ruvson — LIVE · LIVE · ядро в репо · 171ms</title>
+<g><title>ruvson — LIVE · LIVE · ядро в репо · 96ms</title>
 <rect x="338" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="347.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>ruvson-lyrics — LIVE · LIVE · ядро в репо · 166ms</title>
+<g><title>ruvson-lyrics — LIVE · LIVE · ядро в репо · 100ms</title>
 <rect x="369" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="378.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="378.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="383.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>ruvson-rse2 — LIVE · LIVE · ядро в репо · 162ms</title>
+<g><title>ruvson-rse2 — LIVE · LIVE · ядро в репо · 102ms</title>
 <rect x="400" y="248" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="409.7" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="409.7" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="255.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="260" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="414.3" cy="264.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>singulyar — READY · READY · стражи 16/16 · 131ms</title>
+<g><title>singulyar — READY · READY · стражи 16/16 · 129ms</title>
 <rect x="431" y="248" width="24" height="24" rx="5" fill="#22c55e" fill-opacity="0.16" stroke="#22c55e"/>
 <circle cx="440.7" cy="255.4" r="0.94" fill="#22c55e" fill-opacity="0.3"/><circle cx="440.7" cy="260" r="0.94" fill="#22c55e" fill-opacity="0.3"/><circle cx="440.7" cy="264.6" r="0.94" fill="#22c55e" fill-opacity="0.3"/><circle cx="445.3" cy="255.4" r="0.94" fill="#22c55e" fill-opacity="0.3"/><circle cx="445.3" cy="260" r="0.94" fill="#22c55e" fill-opacity="0.3"/><circle cx="445.3" cy="264.6" r="0.94" fill="#22c55e" fill-opacity="0.3"/>
 </g>
-<g><title>singulyar-a0-audit — LIVE · LIVE · ядро в репо · 188ms</title>
+<g><title>singulyar-a0-audit — LIVE · LIVE · ядро в репо · 120ms</title>
 <rect x="28" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="37.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="37.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="42.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>singulyar-llm — LIVE · LIVE · ядро в репо · 152ms</title>
+<g><title>singulyar-llm — LIVE · LIVE · ядро в репо · 102ms</title>
 <rect x="59" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="68.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="68.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="73.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>task-graph-propagator — LIVE · LIVE · ядро в репо · 159ms</title>
+<g><title>task-graph-propagator — LIVE · LIVE · ядро в репо · 102ms</title>
 <rect x="90" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="99.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="99.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="104.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>uace — LIVE · LIVE · ядро в репо · 166ms</title>
+<g><title>uace — LIVE · LIVE · ядро в репо · 92ms</title>
 <rect x="121" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="130.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="130.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="135.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>uace-pml — LIVE · LIVE · ядро в репо · 151ms</title>
+<g><title>uace-pml — LIVE · LIVE · ядро в репо · 106ms</title>
 <rect x="152" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="161.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="161.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="166.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>uace-polymat — LIVE · LIVE · ядро в репо · 177ms</title>
+<g><title>uace-polymat — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="183" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="192.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="192.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="197.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
@@ -318,42 +318,72 @@
 <rect x="214" y="279" width="24" height="24" rx="5" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7"/>
 <circle cx="223.7" cy="286.4" r="0.94" fill="#a855f7" fill-opacity="0.3"/><circle cx="223.7" cy="291" r="0.94" fill="#a855f7" fill-opacity="0.3"/><circle cx="223.7" cy="295.6" r="0.94" fill="#a855f7" fill-opacity="0.3"/><circle cx="228.3" cy="286.4" r="0.94" fill="#a855f7" fill-opacity="0.3"/><circle cx="228.3" cy="291" r="0.94" fill="#a855f7" fill-opacity="0.3"/><circle cx="228.3" cy="295.6" r="0.94" fill="#a855f7" fill-opacity="0.3"/>
 </g>
-<g><title>voice-atlas-llm — LIVE · LIVE · ядро в репо · 176ms</title>
+<g><title>voice-atlas-llm — LIVE · LIVE · ядро в репо · 98ms</title>
 <rect x="245" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="254.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="254.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="259.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>web-evolution-1991-2026 — LIVE · LIVE · ядро в репо · 134ms</title>
+<g><title>web-evolution-1991-2026 — LIVE · LIVE · ядро в репо · 99ms</title>
 <rect x="276" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="285.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="285.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="290.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>windows-chronicle — LIVE · LIVE · ядро в репо · 159ms</title>
+<g><title>windows-chronicle — LIVE · LIVE · ядро в репо · 107ms</title>
 <rect x="307" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="316.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="316.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="321.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
 </g>
-<g><title>yazyk-skvoz-epohi — LIVE · LIVE · ядро в репо · 163ms</title>
+<g><title>yazyk-skvoz-epohi — LIVE · LIVE · ядро в репо · 96ms</title>
 <rect x="338" y="279" width="24" height="24" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"/>
 <circle cx="347.7" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="347.7" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="286.4" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="291" r="0.94" fill="#38bdf8" fill-opacity="0.3"/><circle cx="352.3" cy="295.6" r="0.94" fill="#38bdf8" fill-opacity="0.3"/>
+</g>
+<g><title>factum — WIRE · WIRE · 138ms</title>
+<rect x="369" y="279" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="378.7" cy="286.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="378.7" cy="291" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="378.7" cy="295.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="383.3" cy="286.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="383.3" cy="291" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="383.3" cy="295.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
+</g>
+<g><title>noosetka — WIRE · WIRE · 153ms</title>
+<rect x="400" y="279" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="409.7" cy="286.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="409.7" cy="291" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="409.7" cy="295.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="414.3" cy="286.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="414.3" cy="291" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="414.3" cy="295.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
+</g>
+<g><title>disciplina-myshleniya — WIRE · WIRE · 151ms</title>
+<rect x="431" y="279" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="440.7" cy="286.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="440.7" cy="291" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="440.7" cy="295.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="445.3" cy="286.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="445.3" cy="291" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="445.3" cy="295.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
+</g>
+<g><title>genesis-v05 — WIRE · WIRE · 190ms</title>
+<rect x="28" y="310" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="37.7" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="37.7" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="37.7" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="42.3" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="42.3" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="42.3" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
+</g>
+<g><title>lex-domus — WIRE · WIRE · 138ms</title>
+<rect x="59" y="310" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="68.7" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="68.7" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="68.7" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="73.3" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="73.3" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="73.3" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
+</g>
+<g><title>meta — WIRE · WIRE · 83ms</title>
+<rect x="90" y="310" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="99.7" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="99.7" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="99.7" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="104.3" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="104.3" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="104.3" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
+</g>
+<g><title>nemoy-svidetel — WIRE · WIRE · 193ms</title>
+<rect x="121" y="310" width="24" height="24" rx="5" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b"/>
+<circle cx="130.7" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="130.7" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="130.7" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="135.3" cy="317.4" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="135.3" cy="322" r="0.94" fill="#f59e0b" fill-opacity="0.3"/><circle cx="135.3" cy="326.6" r="0.94" fill="#f59e0b" fill-opacity="0.3"/>
 </g>
 <text x="497" y="128" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" font-weight="bold" fill="#64748b">СТУПЕНИ ДОМА (по промеру)</text>
 <circle cx="501" cy="146" r="3.2" fill="#22c55e"/>
 <text x="511" y="150" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">READY 1 · готов — singulyar</text>
 <circle cx="501" cy="162" r="3.2" fill="#38bdf8"/>
 <text x="511" y="166" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">LIVE 79 · жив — .github, agryp, assembly-protocol +76 ещё</text>
-<circle cx="501" cy="178" r="3.2" fill="#a855f7"/>
-<text x="511" y="182" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">SEALED 1 · опечатан (архив) — universal-agent</text>
-<text x="497" y="212" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" font-weight="bold" fill="#64748b">ОТКАЗЫ · ПРИЗРАКИ (по промеру)</text>
-<text x="511" y="232" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">ни одного отказа — каждый мир говорит правду</text>
-<circle cx="32" cy="331" r="4" fill="#22c55e"/>
-<text x="42" y="335" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">READY</text>
-<circle cx="97" cy="331" r="4" fill="#38bdf8"/>
-<text x="107" y="335" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">LIVE</text>
-<circle cx="155" cy="331" r="4" fill="#f59e0b"/>
-<text x="165" y="335" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">WIRE</text>
-<circle cx="213" cy="331" r="4" fill="#64748b"/>
-<text x="223" y="335" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">GHOST</text>
-<circle cx="278" cy="331" r="4" fill="#ef4444"/>
-<text x="288" y="335" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">DEGRADED</text>
-<circle cx="364" cy="331" r="4" fill="#a855f7"/>
-<text x="374" y="335" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">SEALED</text>
-<text x="872" y="335" text-anchor="end" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#64748b">измерено 2026-12-07T08:37:09Z · noosetka v1.0 · факт = байты</text>
+<circle cx="501" cy="178" r="3.2" fill="#f59e0b"/>
+<text x="511" y="182" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">WIRE 7 · на проводе — factum, noosetka, disciplina-myshleniya…</text>
+<circle cx="501" cy="194" r="3.2" fill="#a855f7"/>
+<text x="511" y="198" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">SEALED 1 · опечатан (архив) — universal-agent</text>
+<text x="497" y="228" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" font-weight="bold" fill="#64748b">ОТКАЗЫ · ПРИЗРАКИ (по промеру)</text>
+<text x="511" y="248" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">ни одного отказа — каждый мир говорит правду</text>
+<circle cx="32" cy="362" r="4" fill="#22c55e"/>
+<text x="42" y="366" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">READY</text>
+<circle cx="97" cy="362" r="4" fill="#38bdf8"/>
+<text x="107" y="366" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">LIVE</text>
+<circle cx="155" cy="362" r="4" fill="#f59e0b"/>
+<text x="165" y="366" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">WIRE</text>
+<circle cx="213" cy="362" r="4" fill="#64748b"/>
+<text x="223" y="366" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">GHOST</text>
+<circle cx="278" cy="362" r="4" fill="#ef4444"/>
+<text x="288" y="366" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">DEGRADED</text>
+<circle cx="364" cy="362" r="4" fill="#a855f7"/>
+<text x="374" y="366" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#94a3b8">SEALED</text>
+<text x="872" y="366" text-anchor="end" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" fill="#64748b">измерено 2026-12-07T09:08:58Z · noosetka v1.0 · факт = байты</text>
 </svg>
