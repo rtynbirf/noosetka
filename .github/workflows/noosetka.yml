@@ -1,5 +1,9 @@
 name: noosetka
 
+concurrency:
+  group: noosetka-${{ github.ref }}
+  cancel-in-progress: false
+
 on:
   push:
     branches: [main]
@@ -27,10 +31,24 @@ jobs:
           python3 noosetka.py verify
           python3 -m unittest test_noosetka -v
 
-      - name: Бот-коммит снимка (append-only, без force)
+      - name: Бот-коммит снимка (append-only, retry без force)
         run: |
           git config user.name "noosetka[bot]"
           git config user.email "noosetka[bot]@users.noreply.github.com"
           git add noosetka.svg noo/snapshot.json
           git diff --cached --quiet || git commit -m "НОО: промер пульта — авт · $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Не удалось безопасно перебазировать снимок на свежий main"
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push отклонён из-за параллельного коммита; повтор $attempt/5"
+            sleep $((attempt * 2))
+          done
+          echo "::error::Не удалось опубликовать снимок после 5 безопасных попыток"
+          exit 1
