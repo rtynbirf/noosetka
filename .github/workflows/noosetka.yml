@@ -9,6 +9,8 @@ on:
       - "layout.json"
       - "noo/**"
       - ".github/workflows/noosetka.yml"
+  pull_request:
+    branches: [main]
   schedule:
     - cron: "23 */6 * * *"
   workflow_dispatch:
@@ -17,7 +19,20 @@ permissions:
   contents: write
 
 jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Проверка генератора и его тестов без публикации
+        run: |
+          python3 noosetka.py verify
+          python3 -m unittest test_noosetka -v
+
   measure:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # pinned checkout action
