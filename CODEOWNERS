@@ -1,0 +1,3 @@
+# CODEOWNERS тела «noosetka» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
