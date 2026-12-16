@@ -11,7 +11,7 @@ REVE: сначала LAYOUT (layout.json), потом RENDER (SVG-пульт + �
 архив → SEALED. Брайль-строка дома — канон latin-g1.
 
 CLI:
-  python3 noosetka.py all      # промер 81 мира → noo/snapshot.json → noosetka.svg + index.html
+  python3 noosetka.py all      # промер 88 миров → noo/snapshot.json → noosetka.svg + index.html
   python3 noosetka.py probe    # только промер
   python3 noosetka.py render   # только рендер из снимка
   python3 noosetka.py verify   # сверка снимка и пульта
@@ -122,6 +122,16 @@ def load_registry(path=None):
             "order": int(it.get("порядок", 0) or 0),
         })
     worlds.sort(key=lambda w: (w["order"], w["repo"].lower()))
+    seen = set()
+    duplicates = set()
+    for world in worlds:
+        key = world["repo"].casefold()
+        if key in seen:
+            duplicates.add(world["repo"])
+        seen.add(key)
+    if duplicates:
+        names = ", ".join(sorted(duplicates, key=str.casefold))
+        raise ValueError("реестр содержит повторяющиеся репозитории: %s" % names)
     return worlds
 
 

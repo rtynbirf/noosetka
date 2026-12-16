@@ -128,6 +128,16 @@ class Sources(unittest.TestCase):
         self.assertEqual([w["repo"] for w in worlds], ["a", "b"])
         self.assertEqual(worlds[0]["branch"], "rumu")
 
+    def test_registry_rejects_duplicate_repositories(self):
+        tmp = Path("/tmp/test_miry_duplicates.json")
+        tmp.write_text(json.dumps({
+            "миры": [
+                {"репо": "Noosetka", "ветка": "main", "порядок": 1},
+                {"репо": "noosetka", "ветка": "main", "порядок": 2},
+            ]}, ensure_ascii=False), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "повторяющиеся репозитории"):
+            N.load_registry(str(tmp))
+
     def test_profile_sealed_marker(self):
         text = (
             "| [`live`](https://github.com/rtynbirf/live) | "
